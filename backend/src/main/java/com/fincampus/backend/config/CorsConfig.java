@@ -1,3 +1,4 @@
+
 package com.fincampus.backend.config;
 
 import org.springframework.beans.factory.annotation.Value;
@@ -9,7 +10,8 @@ import java.util.Arrays;
 
 @Configuration
 public class CorsConfig implements WebMvcConfigurer {
-    @Value("${app.cors.allowed-origins:http://localhost:5173}")
+
+    @Value("${app.cors.allowed-origins:http://localhost:5173,https://fin-campus.vercel.app}")
     private String allowedOrigins;
 
     @Override
